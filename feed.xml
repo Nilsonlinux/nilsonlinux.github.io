@@ -25,7 +25,7 @@
 <ul>
 <li>Stack GStreamer completa incluída no ambiente live e na instalação.</li>
 <li>Painel para configurar a limpeza automática da lixeira e de arquivos temporários.</li>
-<li>NLinux Welcome modernizado em GTK4, integrado à paleta do Noctalia, com atalhos para doação e informações do sistema.</li>
+<li>NLinux Welcome modernizado em GTK4, integrado à paleta do Aurora Shell, com atalhos para doação e informações do sistema.</li>
 <li>A <strong>Data de instalação</strong> no NLinux Welcome agora mostra a data real da instalação, e não mais a data de geração da ISO.</li>
 <li><strong>Loja NLinux Software revisão 374</strong>: corrige o falso aviso de falha quando a instalação de um programa termina com sucesso.</li>
 <li>Limpeza de arquivos temporários sem dependência do GNOME.</li>
@@ -59,7 +59,7 @@
 <ul>
 <li>Stack GStreamer completa incluída no ambiente live e na instalação.</li>
 <li>Painel para configurar a limpeza automática da lixeira e de arquivos temporários.</li>
-<li>NLinux Welcome modernizado em GTK4, integrado à paleta do Noctalia, com atalhos para doação e informações do sistema.</li>
+<li>NLinux Welcome modernizado em GTK4, integrado à paleta do Aurora Shell, com atalhos para doação e informações do sistema.</li>
 <li>A <strong>Data de instalação</strong> no NLinux Welcome agora mostra a data real da instalação, e não mais a data de geração da ISO.</li>
 <li><strong>Loja NLinux Software revisão 374</strong>: corrige o falso aviso de falha quando a instalação de um programa termina com sucesso.</li>
 <li>Limpeza de arquivos temporários sem dependência do GNOME.</li>
@@ -164,7 +164,7 @@
       <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.15</guid>
       <pubDate>Fri, 16 Oct 2026 01:08:55 +0000</pubDate>
       <description><![CDATA[<h1>NLinux — release 2026.10.15</h1>
-<p>Segunda release pública do NLinux, baseada em Arch Linux, com desktop Wayland Umbriel, shell Noctalia V5, instalador visual em 10 etapas e NLinux Software.</p>
+<p>Segunda release pública do NLinux, baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual em 10 etapas e NLinux Software.</p>
 <h2>Novidades</h2>
 <ul>
 <li><strong>opencode incluído</strong> no ambiente live e no sistema instalado, com atalho no menu de aplicativos.</li>
@@ -173,7 +173,7 @@
 <li>Licença GPL-3.0-or-later, avisos de terceiros e cabeçalhos SPDX.</li>
 <li>Catálogo da loja na revisão 373, com 63 aplicativos, incluindo guvcview.</li>
 <li>Chave pública GPG e instruções para verificar commits e tags.</li>
-<li>Atalhos de sessão desativados na tela de bloqueio do Noctalia.</li>
+<li>Atalhos de sessão desativados na tela de bloqueio do Aurora Shell.</li>
 </ul>
 <h2>Download</h2>
 <p><a href="https://drive.google.com/file/d/1OGHENI3Fs6Up4eLDzPFMtUIGkut3XqV2/view?usp=sharing" rel="nofollow">Baixar a ISO NLinux no Google Drive</a> — ISO live para <code>x86_64</code>, aproximadamente 2,9 GB.</p>
@@ -194,7 +194,7 @@
 <li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
 </ul>]]></description>
       <content:encoded><![CDATA[<h1>NLinux — release 2026.10.15</h1>
-<p>Segunda release pública do NLinux, baseada em Arch Linux, com desktop Wayland Umbriel, shell Noctalia V5, instalador visual em 10 etapas e NLinux Software.</p>
+<p>Segunda release pública do NLinux, baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual em 10 etapas e NLinux Software.</p>
 <h2>Novidades</h2>
 <ul>
 <li><strong>opencode incluído</strong> no ambiente live e no sistema instalado, com atalho no menu de aplicativos.</li>
@@ -203,7 +203,7 @@
 <li>Licença GPL-3.0-or-later, avisos de terceiros e cabeçalhos SPDX.</li>
 <li>Catálogo da loja na revisão 373, com 63 aplicativos, incluindo guvcview.</li>
 <li>Chave pública GPG e instruções para verificar commits e tags.</li>
-<li>Atalhos de sessão desativados na tela de bloqueio do Noctalia.</li>
+<li>Atalhos de sessão desativados na tela de bloqueio do Aurora Shell.</li>
 </ul>
 <h2>Download</h2>
 <p><a href="https://drive.google.com/file/d/1OGHENI3Fs6Up4eLDzPFMtUIGkut3XqV2/view?usp=sharing" rel="nofollow">Baixar a ISO NLinux no Google Drive</a> — ISO live para <code>x86_64</code>, aproximadamente 2,9 GB.</p>
@@ -230,11 +230,11 @@
       <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.09</guid>
       <pubDate>Sat, 03 Oct 2026 21:11:32 +0000</pubDate>
       <description><![CDATA[<h1>NLinux — primeira release pública</h1>
-<p>A primeira release pública do NLinux: distribuição baseada em Arch Linux, com desktop Wayland Umbriel, shell Noctalia V5, instalador visual e NLinux Software.</p>
+<p>A primeira release pública do NLinux: distribuição baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual e NLinux Software.</p>
 <h2>Novidades</h2>
 <ul>
 <li>Arch Linux rolling em ISO live para computadores <code>x86_64</code>.</li>
-<li>Desktop Wayland com compositor Umbriel, shell Noctalia V5 e tela de login greetd com noctalia-greeter.</li>
+<li>Desktop Wayland com compositor Umbriel, shell Aurora Shell e tela de login greetd com aurora-greeter.</li>
 <li>Instalador visual em 10 etapas, com progresso real da instalação.</li>
 <li>Instalação rápida offline ou instalação completa online com <code>pacstrap</code> e componentes AUR.</li>
 <li>Sistemas de arquivos ext4 ou btrfs, criptografia opcional LUKS2, perfis gráficos e opções para instalação ao lado de outro sistema.</li>
@@ -264,11 +264,11 @@
 <li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
 </ul>]]></description>
       <content:encoded><![CDATA[<h1>NLinux — primeira release pública</h1>
-<p>A primeira release pública do NLinux: distribuição baseada em Arch Linux, com desktop Wayland Umbriel, shell Noctalia V5, instalador visual e NLinux Software.</p>
+<p>A primeira release pública do NLinux: distribuição baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual e NLinux Software.</p>
 <h2>Novidades</h2>
 <ul>
 <li>Arch Linux rolling em ISO live para computadores <code>x86_64</code>.</li>
-<li>Desktop Wayland com compositor Umbriel, shell Noctalia V5 e tela de login greetd com noctalia-greeter.</li>
+<li>Desktop Wayland com compositor Umbriel, shell Aurora Shell e tela de login greetd com aurora-greeter.</li>
 <li>Instalador visual em 10 etapas, com progresso real da instalação.</li>
 <li>Instalação rápida offline ou instalação completa online com <code>pacstrap</code> e componentes AUR.</li>
 <li>Sistemas de arquivos ext4 ou btrfs, criptografia opcional LUKS2, perfis gráficos e opções para instalação ao lado de outro sistema.</li>

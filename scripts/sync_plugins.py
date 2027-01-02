@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate plugin detail pages from the Noctalia plugins catalog.
+"""Generate plugin detail pages from the Aurora Shell plugins catalog.
 
-Reads Nilsonlinux/noctalia-plugins' catalog.toml and, for EVERY plugin by
+Reads Nilsonlinux/nlinux-aurora-shell' catalog.toml and, for EVERY plugin by
 Nilsonlinux, regenerates plugins/<folder>/index.html from
 scripts/plugin_page_template.html (README converted from Markdown, catalog
 metadata for versions/badges/tags, thumbnail from the plugin repo).
@@ -22,12 +22,12 @@ import urllib.request
 from pathlib import Path
 
 OWNER = "Nilsonlinux"
-REPO = "noctalia-plugins"
+REPO = "nlinux-aurora-shell"
 BRANCH = "main"
 RAW = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}"
 # Official community catalog: a plugin listed there is published on
-# https://noctalia.dev/plugins; otherwise it is still in development.
-COMMUNITY_CATALOG_URL = "https://raw.githubusercontent.com/noctalia-dev/community-plugins/refs/heads/main/catalog.toml"
+# https://aurora-shell.dev/plugins; otherwise it is still in development.
+COMMUNITY_CATALOG_URL = "https://raw.githubusercontent.com/aurora-shell-dev/community-plugins/refs/heads/main/catalog.toml"
 ROOT = Path(__file__).resolve().parent.parent
 PLUGINS_DIR = ROOT / "plugins"
 TEMPLATE = ROOT / "scripts" / "plugin_page_template.html"
@@ -119,15 +119,15 @@ def footer_plugin_list(plugins) -> str:
 
 
 def community_badge(plugin_id: str, community_ids: set) -> str:
-    """Green badge when the plugin is on the official Noctalia Community
+    """Green badge when the plugin is on the official Aurora Shell Community
     catalog, amber "in development" otherwise."""
     if plugin_id in community_ids:
-        return '<span class="badge badge-community"><i class="ti ti-world" aria-hidden="true"></i> On Noctalia Community</span>'
+        return '<span class="badge badge-community"><i class="ti ti-world" aria-hidden="true"></i> On Aurora Shell Community</span>'
     return '<span class="badge badge-dev"><i class="ti ti-tools" aria-hidden="true"></i> Em desenvolvimento</span>'
 
 
 def community_version_badge(plugin, community_versions: dict) -> str:
-    """Compare the version published on the Noctalia Community catalog with the
+    """Compare the version published on the Aurora Shell Community catalog with the
     one on this page: green when in sync, amber with the delta when they differ;
     empty when the plugin is not published on the community."""
     community_version = community_versions.get(plugin["id"])

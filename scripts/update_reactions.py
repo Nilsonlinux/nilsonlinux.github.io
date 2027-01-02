@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build data/reactions.json with per-plugin GitHub issue reaction counts.
 
-Reads all issues from Nilsonlinux/noctalia-plugins and aggregates the +1
+Reads all issues from Nilsonlinux/nlinux-aurora-shell and aggregates the +1
 (reaction) count per plugin folder (the issue title is the folder name). The
 result is written to data/reactions.json so the site can render live-like
 counts without calling the GitHub API from the browser.
@@ -19,7 +19,7 @@ import urllib.request
 from pathlib import Path
 
 OWNER = "Nilsonlinux"
-REPO = "noctalia-plugins"
+REPO = "nlinux-aurora-shell"
 API = f"https://api.github.com/repos/{OWNER}/{REPO}/issues"
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "reactions.json"

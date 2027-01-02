@@ -5,7 +5,7 @@ Este repositório é o código da **página oficial do NLinux**, publicada pelo 
 
 O site é estático (HTML + CSS + JS, sem etapa de build): o que está no branch `main` é o que
 está no ar. O **NLinux** é uma distribuição Linux baseada no **Arch Linux**, com desktop
-Wayland **Umbriel + Noctalia** e um **instalador visual em 10 etapas** — a ISO gera um ambiente
+Wayland **Umbriel + Aurora Shell** e um **instalador visual em 10 etapas** — a ISO gera um ambiente
 ao vivo que boota direto no desktop e instala por uma interface web no navegador.
 
 ---
@@ -25,8 +25,8 @@ ao vivo que boota direto no desktop e instala por uma interface web no navegador
 
 - **Base Arch Linux** (perfil `archiso`/`releng`), bootando **direto no desktop ao vivo** —
   não existe modo separado de instalação por texto no console.
-- **Umbriel** (compositor Wayland) + **Noctalia V5** (shell/desktop) + **greetd** com
-  `noctalia-greeter` para a tela de login.
+- **Umbriel** (compositor Wayland) + **Aurora Shell** (shell/desktop) + **greetd** com
+  `aurora-greeter` para a tela de login.
 - **Instalador web em 10 etapas** (janela kiosk no navegador, em pt-BR e mais 6 idiomas):
   idioma/teclado/fuso, disco, dual boot, sistema de arquivos, espelho, modo, LUKS2, GPU,
   usuário/senha e resumo — com painel de progresso ao vivo.

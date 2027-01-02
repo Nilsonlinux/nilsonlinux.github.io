@@ -17,19 +17,19 @@
 	<link rel="apple-touch-icon" href="https://nilsonlinux.github.io/img/nlinux-logo.png" />
 	<link rel="alternate" type="application/rss+xml" title="NLinux — releases (RSS)" href="https://nilsonlinux.github.io/feed.xml" />
 	<link rel="canonical" href="https://nilsonlinux.github.io/plugins.html" />
-	<meta name="description" content="Nilsonlinux · plugins para Noctalia, projetos Linux e open source." />
+	<meta name="description" content="Aurora Shell · ambiente desktop Wayland do NLinux, desenvolvido por Nilsonlinux." />
 	<meta name="theme-color" content="#070722" />
-	<meta property="og:title" content="Plugins · Nilsonlinux" />
-	<meta property="og:description" content="Nilsonlinux · plugins para Noctalia, projetos Linux e open source." />
+	<meta property="og:title" content="Aurora Shell · Nilsonlinux" />
+	<meta property="og:description" content="Aurora Shell · ambiente desktop Wayland do NLinux, desenvolvido por Nilsonlinux." />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://nilsonlinux.github.io/plugins.html" />
 	<meta property="og:image" content="https://nilsonlinux.github.io/img/user.png" />
 	<meta property="og:image:alt" content="Foto de Nilsonlinux" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="Plugins · Nilsonlinux" />
-	<meta name="twitter:description" content="Nilsonlinux · plugins para Noctalia, projetos Linux e open source." />
+	<meta name="twitter:title" content="Aurora Shell · Nilsonlinux" />
+	<meta name="twitter:description" content="Aurora Shell · ambiente desktop Wayland do NLinux, desenvolvido por Nilsonlinux." />
 	<meta name="twitter:image" content="https://nilsonlinux.github.io/img/user.png" />
-	<title>Plugins · Nilsonlinux</title>
+	<title>Aurora Shell · Nilsonlinux</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -272,6 +272,8 @@
 
 		.plugins-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
 		@media (min-width: 640px) { .plugins-grid { grid-template-columns: repeat(4, 1fr); gap: 1.25rem; } }
+		.plugins-section .plugins-grid { grid-template-columns: repeat(3, 1fr); }
+		@media (max-width: 840px) { .plugins-section .plugins-grid { grid-template-columns: repeat(2, 1fr); } }
 		.plugin-card {
 			position: relative; overflow: hidden; display: flex; flex-direction: column;
 			border: 1px solid var(--border); border-radius: 1.25rem; background: var(--surface);
@@ -454,14 +456,14 @@
 					<a href="docs.html"><i class="ti ti-book-2"></i>&nbsp;Docs</a>
 					<a href="changelog.html"><i class="ti ti-history"></i>&nbsp;Changelog</a>
 					<a href="compilar.html"><i class="ti ti-hammer"></i>&nbsp;Compilar</a>
-					<a href="plugins.html" class="active" aria-current="page"><i class="ti ti-plug"></i>&nbsp;Plugins</a>
+					<a href="plugins.html" class="active" aria-current="page"><i class="ti ti-layers-subtract"></i>&nbsp;Aurora Shell</a>
 				</nav>
 				<div class="header-actions">
 					<a class="icon-btn icon-btn-telegram" href="https://t.me/NLinuxCommunity" target="_blank" rel="noopener noreferrer" aria-label="Canal do Telegram NLinux" title="Telegram NLinux"><i class="ti ti-brand-telegram"></i></a>
 					<a class="icon-btn icon-btn-gh" href="https://github.com/Nilsonlinux" target="_blank" rel="noopener noreferrer" aria-label="GitHub do NLinux" title="GitHub"><i class="ti ti-brand-github"></i></a>
 					<button type="button" class="icon-btn language-toggle" id="languageToggle" aria-label="Mudar para inglês" title="Mudar para inglês"><span aria-hidden="true">EN</span></button>
 					<button type="button" class="icon-btn" id="themeToggle" aria-label="Alternar tema" title="Tema"><i class="ti ti-sun-moon"></i></button>
-					<a class="btn-primary" href="plugins.html#plugins"><i class="ti ti-rocket"></i><span class="btn-label">Plugins</span></a>
+					<a class="btn-primary" href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer"><i class="ti ti-brand-github"></i><span class="btn-label">GitHub</span></a>
 					<button type="button" class="icon-btn nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" title="Menu"><i class="ti ti-menu-2"></i></button>
 				</div>
 			</div>
@@ -473,47 +475,43 @@
 				<a href="docs.html"><i class="ti ti-book-2"></i>&nbsp;Docs</a>
 				<a href="changelog.html"><i class="ti ti-history"></i>&nbsp;Changelog</a>
 				<a href="compilar.html"><i class="ti ti-hammer"></i>&nbsp;Compilar</a>
-				<a href="plugins.html" class="active"><i class="ti ti-plug"></i>&nbsp;Plugins</a>
+				<a href="plugins.html" class="active"><i class="ti ti-layers-subtract"></i>&nbsp;Aurora Shell</a>
 			</nav>
 		</header>
 
 		<main class="site-main">
 			<div class="site-shell">
-				<div class="page-header reveal">
-					<h1>Plugins</h1>
-					<p class="page-subtitle">Plugins para Noctalia, mantidos pelo Nilsonlinux, com dados direto do <b>catalog.toml</b> e das issues.</p>
+				<div class="page-header reveal" id="plugins">
+					<h1>Aurora Shell</h1>
+					<p class="page-subtitle">O ambiente desktop do NLinux: uma shell Wayland moderna, integrada ao Umbriel e construída com <b>Quickshell/QML</b>.</p>
 				</div>
 
-				<div class="catalog-controls reveal">
-					<div class="search-section">
-						<div class="search-container">
-							<i class="ti ti-search search-icon" aria-hidden="true"></i>
-							<input type="search" class="search-input" id="searchInput" placeholder="Buscar por nome, descrição ou autor..." aria-label="Buscar plugins" autocomplete="off" />
-						</div>
+				<div class="catalog-controls reveal" style="text-align:left">
+					<div class="filters-heading" style="border-top:0;padding-top:0">
+						<div class="filters-title"><i class="ti ti-info-circle" aria-hidden="true"></i><span>Sobre a shell</span></div>
+						<span class="tag-chip selected" style="pointer-events:none">Versão 1.0.0</span>
 					</div>
-					<div class="filters-heading">
-						<div class="filters-title"><i class="ti ti-adjustments-horizontal" aria-hidden="true"></i><span>Filtrar plugins</span></div>
-						<label class="sort-control"><span>Ordenar por</span>
-							<select id="sortSelect">
-								<option value="name" selected>Nome</option>
-								<option value="updated">Atualização recente</option>
-							</select>
-						</label>
-					</div>
-					<div class="filter-group">
-						<span class="filter-label">Tags</span>
-						<div class="tag-filters" id="tagFilters">
-							<button class="tag-chip selected" data-tag="all" aria-pressed="true">Todas</button>
-						</div>
+					<p style="margin-top:1rem;color:var(--fg-dim);line-height:1.75">Aurora Shell reúne barra, ilha de notificações, dock, lançador de aplicativos, central de configurações, monitoramento do sistema, clima, calendário, música, pop-ups e tela de bloqueio em uma interface consistente para Wayland.</p>
+				</div>
+
+				<div class="plugins-section reveal">
+					<h2 class="section-title">Recursos da Aurora</h2>
+					<div class="plugins-grid">
+						<article class="plugin-card"><div class="plugin-body"><div class="plugin-title-row"><span class="plugin-icon"><i class="ti ti-bell"></i></span><div><h3 class="plugin-name">Notificações</h3></div></div><p class="plugin-desc">Centro de notificações, cartões, sons e controle rápido da interface.</p></div></article>
+						<article class="plugin-card"><div class="plugin-body"><div class="plugin-title-row"><span class="plugin-icon"><i class="ti ti-layout-dock"></i></span><div><h3 class="plugin-name">Barra e dock</h3></div></div><p class="plugin-desc">Ilha superior, áreas de trabalho, dock inteligente e alternador de janelas.</p></div></article>
+						<article class="plugin-card"><div class="plugin-body"><div class="plugin-title-row"><span class="plugin-icon"><i class="ti ti-app-window"></i></span><div><h3 class="plugin-name">Aplicativos</h3></div></div><p class="plugin-desc">Lançador de apps, pesquisa, favoritos e integração com a Loja NLinux.</p></div></article>
+						<article class="plugin-card"><div class="plugin-body"><div class="plugin-title-row"><span class="plugin-icon"><i class="ti ti-device-desktop-analytics"></i></span><div><h3 class="plugin-name">Monitoramento</h3></div></div><p class="plugin-desc">CPU, memória, temperatura, rede, bateria e atualizações em tempo real.</p></div></article>
+						<article class="plugin-card"><div class="plugin-body"><div class="plugin-title-row"><span class="plugin-icon"><i class="ti ti-photo"></i></span><div><h3 class="plugin-name">Visual e papéis</h3></div></div><p class="plugin-desc">Papel de parede animado, temas, fontes, brilho e aparência personalizável.</p></div></article>
+						<article class="plugin-card"><div class="plugin-body"><div class="plugin-title-row"><span class="plugin-icon"><i class="ti ti-lock"></i></span><div><h3 class="plugin-name">Sessão e segurança</h3></div></div><p class="plugin-desc">Bloqueio da tela, alternância de usuário, suspensão e autenticação Polkit.</p></div></article>
 					</div>
 				</div>
 
-				<div class="plugins-section reveal" id="plugins">
-					<h2 class="section-title">Plugins <span class="count" id="statPlugins">—</span></h2>
-					<div class="catalog-status"><span class="pulse"></span><span id="catalogStatus">Sincronizando catálogo…</span></div>
-					<div class="plugins-grid" id="plugins-container">
-						<div class="loading"><i class="ti ti-loader-2 spin"></i>&nbsp; Carregando catálogo…</div>
+				<div class="catalog-controls reveal" style="text-align:left">
+					<div class="filters-heading" style="border-top:0;padding-top:0">
+						<div class="filters-title"><i class="ti ti-brand-github" aria-hidden="true"></i><span>Código-fonte</span></div>
 					</div>
+					<p style="margin:1rem 0;color:var(--fg-dim);line-height:1.7">A Aurora Shell é open source. Consulte o código, os arquivos QML, a configuração e as instruções de execução no repositório oficial.</p>
+					<a class="btn-primary" href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer"><i class="ti ti-brand-github"></i> Abrir repositório</a>
 				</div>
 			</div>
 		</main>
@@ -526,26 +524,29 @@
 							<img src="img/user.png" alt="Nilsonlinux" width="40" height="40" />
 							<div>
 								<p style="font-weight:600;letter-spacing:-.01em">Nilsonlinux</p>
-								<p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--faint)">plugins · linux · open source</p>
+								<p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--faint)">aurora · linux · open source</p>
 							</div>
 						</div>
-						<p class="footer-blurb">Desenvolvedor focado em Linux, Noctalia e automação. Plugins e projetos open source, com dados atualizados diretamente do <b>catalog.toml</b> e das APIs do GitHub.</p>
+						<p class="footer-blurb">Desenvolvedor focado em Linux, interfaces Wayland e automação. Conheça a Aurora Shell e os projetos open source do NLinux.</p>
 						<a href="doar.html" class="btn-primary" style="margin-top:1rem; display:inline-flex; align-items:center; gap:.5rem;">
 							<span>❤️</span> Apoie o projeto
 						</a>
 					</div>
 					<div class="footer-links">
-						<nav class="footer-col" aria-label="Plugins">
-							<p>Plugins</p>
-							<ul id="footer-plugin-list"></ul>
+						<nav class="footer-col" aria-label="Aurora Shell">
+							<p>Aurora Shell</p>
+							<ul>
+								<li><a href="#plugins">Visão geral</a></li>
+								<li><a href="recursos.html">Recursos do NLinux</a></li>
+								<li><a href="docs.html">Documentação</a></li>
+							</ul>
 						</nav>
 						<nav class="footer-col" aria-label="Projetos">
 							<p>Projetos</p>
 							<ul>
 								<li><a href="changelog.html">Changelog</a></li>
-								<li><a href="https://github.com/Nilsonlinux/noctalia-plugins" target="_blank" rel="noopener noreferrer">noctalia-plugins</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">nlinux-aurora-shell</a></li>
 								<li><a href="https://github.com/Nilsonlinux?tab=repositories" target="_blank" rel="noopener noreferrer">Repositórios</a></li>
-								<li><a href="https://raw.githubusercontent.com/Nilsonlinux/noctalia-plugins/refs/heads/main/catalog.toml" target="_blank" rel="noopener noreferrer">catalog.toml</a></li>
 								<li><a href="sobre.html">Sobre</a></li>
 								<li><a href="feed.xml">Feed RSS</a></li>
 							</ul>
@@ -554,22 +555,22 @@
 							<p>Docs</p>
 							<ul>
 								<li><a href="docs.html">Documentação do NLinux</a></li>
-								<li><a href="https://docs.noctalia.dev" target="_blank" rel="noopener noreferrer">Noctalia Docs</a></li>
-								<li><a href="https://docs.noctalia.dev/plugins" target="_blank" rel="noopener noreferrer">Plugins API</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">Código da Aurora</a></li>
+								<li><a href="compilar.html">Como compilar o NLinux</a></li>
 							</ul>
 						</nav>
 						<nav class="footer-col" aria-label="Comunidade">
 							<p>Redes</p>
 							<ul>
 								<li><a href="https://github.com/Nilsonlinux" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-								<li><a href="https://discord.noctalia.dev" target="_blank" rel="noopener noreferrer">Discord Noctalia</a></li>
+								<li><a href="https://t.me/NLinuxCommunity" target="_blank" rel="noopener noreferrer">Telegram NLinux</a></li>
 							</ul>
 						</nav>
 					</div>
 				</div>
 				<div class="footer-bottom">
 					<p>© <span id="year"></span> Nilsonlinux · feito com código, Linux e curiosidade.</p>
-					<p id="footerStats">— plugins · — releases · <span id="statJoinhas" data-total-likes>0</span> joinhas</p>
+					<p>Aurora Shell · Quickshell · Wayland</p>
 				</div>
 			</div>
 		</footer>
@@ -581,21 +582,10 @@
 <script>
 (() => {
 	const $ = s => document.querySelector(s);
-	const username = 'Nilsonlinux';
-	const catalogUrl = 'https://raw.githubusercontent.com/Nilsonlinux/noctalia-plugins/refs/heads/main/catalog.toml';
-	const communityUrl = 'https://raw.githubusercontent.com/noctalia-dev/community-plugins/refs/heads/main/catalog.toml';
-
-	const escapeHTML = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
-	const repoFolder = id => id.split('/').pop();
-	const date = ts => ts ? new Date(Number(ts) * 1000).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }) : '—';
-	const icon = name => `ti-${(name || 'plug').replace(/^brand-/, 'brand-')}`;
-
-	// ---- Tema (igual ao noctalia.dev) ----
 	const themeBtn = $('#themeToggle');
-	const themeIcon = () => themeBtn.querySelector('i');
 	function syncThemeIcon() {
 		const dark = document.documentElement.getAttribute('data-theme') === 'dark';
-		themeIcon().className = dark ? 'ti ti-sun' : 'ti ti-moon';
+		themeBtn.querySelector('i').className = dark ? 'ti ti-sun' : 'ti ti-moon';
 		themeBtn.setAttribute('aria-label', dark ? 'Alternar para tema claro' : 'Alternar para tema escuro');
 	}
 	themeBtn.addEventListener('click', () => {
@@ -607,7 +597,6 @@
 	syncThemeIcon();
 	$('#year').textContent = new Date().getFullYear();
 
-	// ---- Menu móvel (sanduíche) ----
 	const navToggle = $('#navToggle');
 	const mobileMenu = $('#mobileMenu');
 	const menuIcon = () => navToggle.querySelector('i');
@@ -626,203 +615,14 @@
 	mobileMenu.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
 	window.addEventListener('resize', () => { if (innerWidth >= 1280) closeMenu(); });
 
-	// ---- Parse do catalog.toml ----
-	function parseValue(raw) {
-		raw = raw.trim();
-		if ((raw.startsWith('"') && raw.endsWith('"')) || (raw.startsWith("'") && raw.endsWith("'"))) return raw.slice(1, -1);
-		if (raw.startsWith('[') && raw.endsWith(']')) {
-			const inner = raw.slice(1, -1); const out = []; let cur = '', quote = false;
-			for (const ch of inner) {
-				if (ch === '"') quote = !quote;
-				if (ch === ',' && !quote) { if (cur.trim()) out.push(parseValue(cur)); cur = ''; }
-				else cur += ch;
-			}
-			if (cur.trim()) out.push(parseValue(cur));
-			return out;
-		}
-		if (/^-?\d+(?:\.\d+)?$/.test(raw)) return Number(raw);
-		return raw;
-	}
-	function parseCatalog(toml) {
-		const plugins = []; let current = null;
-		for (const original of toml.split(/\r?\n/)) {
-			const line = original.trim();
-			if (!line || line.startsWith('#')) continue;
-			if (line === '[[plugin]]') { if (current) plugins.push(current); current = { releases: [] }; continue; }
-			if (line === '[[plugin.release]]') { if (current) current.releases.push({}); continue; }
-			const m = line.match(/^([A-Za-z0-9_]+)\s*=\s*(.*)$/);
-			if (!m || !current) continue;
-			const key = m[1], value = parseValue(m[2]);
-			const target = current.releases.length && /^(plugin_api|version|updated_at|rev|checksum)$/.test(key) ? current.releases[current.releases.length - 1] : current;
-			target[key] = value;
-		}
-		if (current) plugins.push(current);
-		return plugins.filter(p => p.id);
-	}
-
-	// ---- Dados ----
-	async function fetchCatalog() {
-		const r = await fetch(`${catalogUrl}?t=${Date.now()}`, { cache: 'no-store' });
-		if (!r.ok) throw new Error('catalog');
-		return parseCatalog(await r.text());
-	}
-	let communityIds = new Set();
-	async function fetchCommunityIds() {
-		try {
-			const r = await fetch(`${communityUrl}?t=${Date.now()}`, { cache: 'no-store' });
-			if (!r.ok) return;
-			communityIds = new Set(parseCatalog(await r.text()).map(p => p.id));
-		} catch {}
-	}
-	// reactions.json é estático, gerado via Actions — zero chamadas à API do GitHub no navegador.
-	let reactions = {};
-	async function fetchReactions() {
-		try {
-			const r = await fetch(`data/reactions.json?t=${Date.now()}`, { cache: 'no-store' });
-			if (!r.ok) return;
-			const data = await r.json();
-			if (data && typeof data.reactions === 'object') reactions = data.reactions;
-		} catch {}
-	}
-	function reactionOf(folder) { return reactions[folder] || { likes: 0, issues: 0, issue: null }; }
-	function issueUrl(folder) {
-		const r = reactionOf(folder);
-		return r.issue
-			? `https://github.com/${username}/noctalia-plugins/issues/${r.issue}`
-			: `https://github.com/${username}/noctalia-plugins/issues?q=is%3Aissue+${encodeURIComponent(folder)}`;
-	}
-
-	function renderReleases(p) {
-		const releases = [...(p.releases || [])].sort((a, b) => Number(b.updated_at || 0) - Number(a.updated_at || 0));
-		if (!releases.length) return '';
-		return `<details class="releases">
-			<summary><span><i class="ti ti-git-branch"></i>&nbsp; Releases do catálogo</span><span class="release-count">${releases.length} ${releases.length === 1 ? 'versão' : 'versões'}</span></summary>
-			<div class="release-list">${releases.map((r, i) => `<div class="release-row"><b class="${i === 0 ? 'latest' : ''}">v${escapeHTML(r.version)}</b><span>API ${escapeHTML(r.plugin_api)}</span><span>${date(r.updated_at)}</span></div>`).join('')}</div>
-		</details>`;
-	}
-
-	function cardHTML(p) {
-		const folder = repoFolder(p.id);
-		const url = `https://github.com/${username}/noctalia-plugins/tree/main/${folder}`;
-		const thumb = `https://raw.githubusercontent.com/${username}/noctalia-plugins/main/${folder}/thumbnail.webp`;
-		return `<article class="plugin-card">
-			<a class="plugin-thumb" href="plugins/${folder}/">
-				<img src="${thumb}" alt="${escapeHTML(p.name)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'thumb-fallback',innerHTML:'<i class=&quot;ti ${icon(p.icon)}&quot;></i>'}))">
-			</a>
-			<div class="plugin-body">
-				<div class="plugin-title-row">
-					<span class="plugin-icon"><i class="ti ${icon(p.icon)}"></i></span>
-					<div>
-						<a class="plugin-name" href="plugins/${folder}/">${escapeHTML(p.name)}</a>
-						<div class="plugin-id">${escapeHTML(p.id)}</div>
-					<div class="card-badge ${communityIds.has(p.id) ? 'on-community' : 'in-dev'}" title="${communityIds.has(p.id) ? 'Publicado no Noctalia Community' : 'Em desenvolvimento'}"><i class="ti ${communityIds.has(p.id) ? 'ti-world' : 'ti-tools'}"></i> ${communityIds.has(p.id) ? 'On Community' : 'Em desenvolvimento'}</div>
-					</div>
-					<a href="${url}" target="_blank" rel="noopener" title="Repositório no GitHub" aria-label="Repositório no GitHub"><i class="ti ti-brand-github" style="color:var(--faint);font-size:1.05rem"></i></a>
-				</div>
-				<div class="plugin-desc">${escapeHTML(p.description || 'Sem descrição.')}</div>
-				<div class="meta-grid" style="margin-top:.8rem">
-					<div class="meta-box"><span>Autor</span><b>${escapeHTML(p.author || '—')}</b></div>
-					<div class="meta-box"><span>Plugin API</span><b>${escapeHTML(p.plugin_api)}</b></div>
-					<div class="meta-box"><span>Versão</span><b>v${escapeHTML(p.version)}</b></div>
-				</div>
-				<div class="meta-grid">
-					<div class="meta-box"><span>Adicionado</span><b>${date(p.added_at)}</b></div>
-					<div class="meta-box"><span>Atualizado</span><b>${date(p.updated_at)}</b></div>
-					<div class="meta-box"><span>Licença</span><b>${escapeHTML(p.license || '—')}</b></div>
-				</div>
-				<div class="tags">${(p.tags || []).map(t => `<span class="tag">${escapeHTML(t)}</span>`).join('')}</div>
-				${renderReleases(p)}
-				<div class="plugin-footer">
-					<a class="reaction" data-reaction data-folder="${folder}" href="${issueUrl(folder)}" target="_blank" rel="noopener" title="Curtir no GitHub"><i class="ti ti-thumb-up"></i><strong data-likes>${reactionOf(folder).likes}</strong><span data-likes-word> ${reactionOf(folder).likes === 1 ? 'joinha' : 'joinhas'}</span></a>
-					<a class="repo-link" href="${url}" target="_blank" rel="noopener">GitHub <i class="ti ti-arrow-up-right"></i></a>
-				</div>
-			</div>
-		</article>`;
-	}
-
-	// ---- Filtros (busca, tag, ordenação) ----
-	const state = { query: '', tag: 'all', sort: 'name' };
-	let plugins = [];
-
-	$('#searchInput').addEventListener('input', e => { state.query = e.target.value.trim().toLowerCase(); render(); });
-	$('#sortSelect').addEventListener('change', e => { state.sort = e.target.value; render(); });
-
-	function buildTagFilters() {
-		const counts = {};
-		plugins.forEach(p => (p.tags || []).forEach(t => { counts[t] = (counts[t] || 0) + 1; }));
-		const tags = Object.keys(counts).sort();
-		$('#tagFilters').innerHTML = `<button class="tag-chip ${state.tag === 'all' ? 'selected' : ''}" data-tag="all" aria-pressed="${state.tag === 'all'}">Todas</button>` +
-			tags.map(t => `<button class="tag-chip ${state.tag === t ? 'selected' : ''}" data-tag="${escapeHTML(t)}" aria-pressed="${state.tag === t}">${escapeHTML(t)} · ${counts[t]}</button>`).join('');
-		document.querySelectorAll('#tagFilters .tag-chip').forEach(btn => {
-			btn.addEventListener('click', () => {
-				state.tag = btn.dataset.tag;
-				buildTagFilters();
-				render();
-			});
-		});
-	}
-
-	function filtered() {
-		let list = plugins.filter(p => {
-			if (state.tag !== 'all' && !(p.tags || []).includes(state.tag)) return false;
-			if (state.query) {
-				const hay = `${p.name} ${p.description} ${p.author} ${p.id}`.toLowerCase();
-				if (!hay.includes(state.query)) return false;
-			}
-			return true;
-		});
-		if (state.sort === 'updated') list = list.sort((a, b) => Number(b.updated_at || 0) - Number(a.updated_at || 0));
-		else list = list.sort((a, b) => a.name.localeCompare(b.name));
-		return list;
-	}
-
-	function render() {
-		const list = filtered();
-		if (!plugins.length) return;
-		$('#plugins-container').innerHTML = list.length
-			? list.map(cardHTML).join('')
-			: '<div class="empty"><i class="ti ti-filter-off"></i><br>Nenhum plugin corresponde aos filtros.</div>';
-	}
-
-	async function loadPlugins() {
-		const status = $('#catalogStatus');
-		try {
-			const all = await fetchCatalog();
-			plugins = all.filter(p => (p.author || '').toLowerCase() === 'nilsonlinux');
-			await fetchReactions();
-			plugins = plugins.map(p => ({ ...p, reaction: reactionOf(repoFolder(p.id)) }));
-			await fetchCommunityIds();
-
-			const totalReleases = plugins.reduce((s, p) => s + (p.releases || []).length, 0);
-			const totalLikes = plugins.reduce((s, p) => s + p.reaction.likes, 0);
-			$('#statPlugins').textContent = plugins.length;
-			$('#footerStats').innerHTML = `${plugins.length} plugins · ${totalReleases} releases · <span data-total-likes>${totalLikes}</span> joinhas`;
-			status.textContent = `catálogo atualizado · ${plugins.length} plugins`;
-
-			$('#footer-plugin-list').innerHTML = [...plugins].sort((a, b) => a.name.localeCompare(b.name))
-				.map(p => `<li><a href="plugins/${encodeURIComponent(repoFolder(p.id))}/">${escapeHTML(p.name)}</a></li>`).join('');
-
-			buildTagFilters();
-			render();
-		} catch (e) {
-			status.textContent = 'não foi possível sincronizar agora';
-			$('#plugins-container').innerHTML = '<div class="empty"><i class="ti ti-alert-triangle"></i><br>Não foi possível carregar o catalog.toml.</div>';
-			$('#statPlugins').textContent = '—';
-		}
-	}
-
-	// ---- Reveal + scroll ----
 	const observer = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: .08 });
 	document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 	const topBtn = $('#backToTop');
 	window.addEventListener('scroll', () => topBtn.classList.toggle('visible', scrollY > 500), { passive: true });
 	topBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
-
-	loadPlugins();
 })();
 </script>
-<script src="plugins/reaction.js" defer></script>
 <script src="/js/language.js?v=4" defer></script>
 </body>
 </html>

@@ -22,7 +22,7 @@
 	<meta property="og:site_name" content="Nilsonlinux" />
 	<meta property="og:title" content="Contact Notification Sounds · Nilsonlinux" />
 	<meta property="og:description" content="Plays a unique sound (OGG/MP3) for notifications from people in your contact list." />
-	<meta property="og:image" content="https://raw.githubusercontent.com/Nilsonlinux/noctalia-plugins/main/contact-sounds/thumbnail.webp" />
+	<meta property="og:image" content="https://github.com/Nilsonlinux/nlinux-aurora-shell/raw/refs/heads/main/contact-sounds/thumbnail.webp" />
 	<title>Contact Notification Sounds · Plugins · Nilsonlinux</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,14 +60,14 @@
 					<a href="../../docs.html"><i class="ti ti-book-2"></i>&nbsp;Docs</a>
 					<a href="../../changelog.html"><i class="ti ti-history"></i>&nbsp;Changelog</a>
 					<a href="../../compilar.html"><i class="ti ti-hammer"></i>&nbsp;Compilar</a>
-					<a href="../../plugins.html" class="active" aria-current="page"><i class="ti ti-plug"></i>&nbsp;Plugins</a>
+					<a href="../../plugins.html" class="active" aria-current="page"><i class="ti ti-plug"></i>&nbsp;Aurora Shell</a>
 				</nav>
 				<div class="header-actions">
 					<a class="icon-btn icon-btn-telegram" href="https://t.me/NLinuxCommunity" target="_blank" rel="noopener noreferrer" aria-label="Canal do Telegram NLinux" title="Telegram NLinux"><i class="ti ti-brand-telegram"></i></a>
 					<a class="icon-btn icon-btn-gh" href="https://github.com/Nilsonlinux" target="_blank" rel="noopener noreferrer" aria-label="GitHub do NLinux" title="GitHub"><i class="ti ti-brand-github"></i></a>
 					<button type="button" class="icon-btn language-toggle" id="languageToggle" aria-label="Mudar para inglês" title="Mudar para inglês"><span aria-hidden="true">EN</span></button>
 					<button type="button" class="icon-btn" id="themeToggle" aria-label="Alternar tema" title="Tema"><i class="ti ti-sun-moon"></i></button>
-					<a class="btn-primary" href="../../plugins.html"><i class="ti ti-rocket"></i><span class="btn-label">Plugins</span></a>
+					<a class="btn-primary" href="../../plugins.html"><i class="ti ti-rocket"></i><span class="btn-label">Aurora</span></a>
 					<button type="button" class="icon-btn nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" title="Menu"><i class="ti ti-menu-2"></i></button>
 				</div>
 			</div>
@@ -79,7 +79,7 @@
 				<a href="../../docs.html"><i class="ti ti-book-2"></i>&nbsp;Docs</a>
 				<a href="../../changelog.html"><i class="ti ti-history"></i>&nbsp;Changelog</a>
 				<a href="../../compilar.html"><i class="ti ti-hammer"></i>&nbsp;Compilar</a>
-				<a href="../../plugins.html" class="active"><i class="ti ti-plug"></i>&nbsp;Plugins</a>
+				<a href="../../plugins.html" class="active"><i class="ti ti-plug"></i>&nbsp;Aurora Shell</a>
 			</nav>
 		</header>
 
@@ -89,13 +89,13 @@
 
 				<div class="hero-section reveal">
 					<div class="hero-image">
-						<img src="https://raw.githubusercontent.com/Nilsonlinux/noctalia-plugins/main/contact-sounds/thumbnail.webp" alt="Contact Notification Sounds" loading="eager" />
+						<img src="https://github.com/Nilsonlinux/nlinux-aurora-shell/raw/refs/heads/main/contact-sounds/thumbnail.webp" alt="Contact Notification Sounds" loading="eager" />
 						<div class="preview-placeholder" style="display:none"><div class="placeholder-icon">📦</div></div>
 					</div>
 				</div>
 
 				<div class="badge-row reveal">
-					<span class="badge badge-community"><i class="ti ti-world" aria-hidden="true"></i> On Noctalia Community</span>
+					<span class="badge badge-community"><i class="ti ti-world" aria-hidden="true"></i> On Aurora Shell Community</span>
 					<span class="badge badge-community" title="Versão da Community em dia"><i class="ti ti-checks" aria-hidden="true"></i> Community v1.5.3</span>
 					<a class="reaction-btn" data-reaction data-folder="contact-sounds" href="#" target="_blank" rel="noopener noreferrer" title="Curtir no GitHub"><i class="ti ti-thumb-up" aria-hidden="true"></i><strong data-likes>0</strong><span data-likes-word> joinhas</span></a>
 					<span class="badge"><i class="ti ti-edit" aria-hidden="true"></i> v1.5.3</span>
@@ -168,40 +168,40 @@ default) and plays the assigned sound for the first contact matched.</p>
 </ul>
 <h2>How it works</h2>
 <p>Entries are edited <strong>only from the panel</strong>, and the contact list is owned by
-the plugin itself — it does <strong>not</strong> live in Noctalia's app settings.</p>
+the plugin itself — it does <strong>not</strong> live in Aurora Shell's app settings.</p>
 <ul>
 <li>The authoritative list is kept in the plugin's <strong>persistent data file</strong>
-  <code>~/.local/state/noctalia/plugins/data/nilsonlinux/contact-sounds/state.json</code>
-  (via <code>noctalia.pluginDataDir()</code>, which survives plugin updates and Noctalia
+  <code>~/.local/state/aurora-shell/plugins/data/nilsonlinux/contact-sounds/state.json</code>
+  (via <code>aurora-shell.pluginDataDir()</code>, which survives plugin updates and Aurora Shell
   restarts). Every add/edit/delete/reorder in the panel is sent as a command to
-  the <code>monitor</code> service (<code>noctalia.state</code> "contacts.cmd"), which applies it,
+  the <code>monitor</code> service (<code>aurora-shell.state</code> "contacts.cmd"), which applies it,
   writes <code>state.json</code> immediately and republishes — no config reload, so the
   panel never closes while you edit.</li>
 <li>On startup, the service loads the list back from <code>state.json</code> and republishes
   it as <code>contacts.data</code>. The panel reads the current value with
-  <code>noctalia.state.get("contacts.data")</code> on load and watches it for changes, so
+  <code>aurora-shell.state.get("contacts.data")</code> on load and watches it for changes, so
   a freshly opened panel always shows the real saved list — not whatever the
   app config still has.</li>
 <li><code>service.luau</code> runs <code>scripts/monitor.sh</code>, a <code>dbus-monitor</code> pipeline that
   watches the <code>org.freedesktop.Notifications</code> session interface and forwards
   every <code>Notify()</code> call as <code>app \x1e title \x1e body</code>.</li>
 <li>The service matches contact names in that text and plays the sound through
-  Noctalia's audio system (<code>noctalia.sound</code>); plugin sounds are not silenced by
+  Aurora Shell's audio system (<code>aurora-shell.sound</code>); plugin sounds are not silenced by
   Do Not Disturb. A folder entry resolves to its picked sound, or a random
   member, per hit. Sounds are loaded one per tick to respect the runtime's
   pending-load cap, and a rapid second hit reloads a ring slot so it is never
   suppressed while a previous copy is still playing.</li>
 <li><strong>Stop</strong>: there is no runtime "stop" API for playback, so the stop button
-  runs <code>scripts/stop_sounds.py</code>, which finds the active <code>noctalia-sound</code>
+  runs <code>scripts/stop_sounds.py</code>, which finds the active <code>aurora-shell-sound</code>
   PipeWire nodes in <code>pw-dump</code> and destroys them with <code>pw-cli</code>. Afterwards the
   service invalidates the loaded buffers, so the next play always mints a fresh
   one. <code>scripts/sound_durations.py</code> probes how long each sound is (via
   <code>ffprobe</code>, <code>mutagen</code> or a <code>.wav</code> header) so the stop button only appears for
   sounds longer than ~5s.</li>
 <li><strong>Exclusive sound</strong>: the service keeps
-  <code>~/.config/noctalia/contact-sounds.toml</code> in sync with
+  <code>~/.config/aurora-shell/contact-sounds.toml</code> in sync with
   <code>[notification.filter.contact-sounds-*]</code> rules that set <code>play_sound = false</code>
-  (<code>scripts/sync_filter.sh</code>), so Noctalia's system notification sound is
+  (<code>scripts/sync_filter.sh</code>), so Aurora Shell's system notification sound is
   suppressed exactly when the plugin will play a contact's audio. The rules
   only cover contact sounds that loaded, are disabled while case-sensitive
   matching is on (system filters are always case-insensitive), and become one
@@ -213,7 +213,7 @@ the plugin itself — it does <strong>not</strong> live in Noctalia's app settin
   control-center tile; both open the panel.</li>
 </ul>
 <p>Open the panel directly with:</p>
-<pre><code class="language-sh">noctalia msg panel-toggle nilsonlinux/contact-sounds:Panel
+<pre><code class="language-sh">aurora-shell msg panel-toggle nilsonlinux/contact-sounds:Panel
 </code></pre>
 <h2>Requirements</h2>
 <ul>
@@ -239,7 +239,7 @@ from <strong>Settings → Plugins</strong> so the list can't be edited outside t
    - <strong>Photo / icon path</strong> — optional avatar for the row.</li>
 <li><strong>Save</strong> — the entry is written to the plugin's <code>state.json</code> instantly and
    appears in the list. It survives plugin reloads, plugin updates and
-   restarting Noctalia.</li>
+   restarting Aurora Shell.</li>
 <li><strong>Play</strong> (<code>▶</code>) — hear the entry's sound; <strong>Edit</strong> (<code>✎</code>) and <strong>Delete</strong> (<code>🗑</code>,
    confirm with <code>✓</code>/<code>✕</code> in the row) manage entries, and <strong>Drag</strong> any row's
    handle to reorder the list.</li>
@@ -330,15 +330,15 @@ from <strong>Settings → Plugins</strong> so the list can't be edited outside t
 <p>Notification text and panel labels come from <code>translations/&lt;locale&gt;.json</code>
 (English and <code>pt-BR</code> included).</p>
 <p>The contact list is stored in the plugin's persistent data file
-(<code>noctalia.pluginDataDir()/state.json</code>) — it is never kept in the app-managed
+(<code>aurora-shell.pluginDataDir()/state.json</code>) — it is never kept in the app-managed
 <code>settings.toml</code>, so panel-created entries survive config reloads and plugin
 updates untouched.</p>
-<p><code>~/.config/noctalia/contact-sounds.toml</code> is managed by the plugin
+<p><code>~/.config/aurora-shell/contact-sounds.toml</code> is managed by the plugin
 (<code>scripts/sync_filter.sh</code>) and should not be edited by hand. Matching is always
 case-insensitive for the exclusive-sound suppression; with <code>only_apps</code> set, a
 contact must appear in the notification summary or body (a name that only shows
 up in the app name is covered only when no app allow-list is configured).</p>
-<p>Sound files are played at the <a href="https://noctalia.dev">Noctalia</a> audio volume.</p>
+<p>Sound files are played at the <a href="https://aurora-shell.dev">Aurora Shell</a> audio volume.</p>
 <h2>License</h2>
 <p>MIT</p>
 					</div>
@@ -371,11 +371,11 @@ up in the app name is covered only when no app allow-list is configured).</p>
 							</tbody>
 						</table>
 					</div>
-					<p class="versions-note">Versões antigas continuam instaláveis em uma release do Noctalia cuja plugin API seja inferior à da versão mais recente.</p>
+					<p class="versions-note">Versões antigas continuam instaláveis em uma release do Aurora Shell cuja plugin API seja inferior à da versão mais recente.</p>
 				</div>
 
 				<div class="actions reveal">
-					<a href="https://github.com/Nilsonlinux/noctalia-plugins/tree/main/contact-sounds" target="_blank" rel="noopener noreferrer" class="github-btn"><i class="ti ti-brand-github" aria-hidden="true"></i> Ver no GitHub <i class="ti ti-external-link" aria-hidden="true"></i></a>
+					<a href="https://github.com/Nilsonlinux/nlinux-aurora-shell/tree/main/contact-sounds" target="_blank" rel="noopener noreferrer" class="github-btn"><i class="ti ti-brand-github" aria-hidden="true"></i> Ver no GitHub <i class="ti ti-external-link" aria-hidden="true"></i></a>
 				</div>
 			</div>
 		</main>
@@ -391,14 +391,14 @@ up in the app name is covered only when no app allow-list is configured).</p>
 								<p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--faint)">plugins · linux · open source</p>
 							</div>
 						</div>
-						<p class="footer-blurb">Desenvolvedor focado em Linux, Noctalia e automação. Plugins e projetos open source, com dados atualizados diretamente do <b>catalog.toml</b> e das APIs do GitHub.</p>
+						<p class="footer-blurb">Desenvolvedor focado em Linux, Aurora Shell e automação. Plugins e projetos open source, com dados atualizados diretamente do <b>catalog.toml</b> e das APIs do GitHub.</p>
 						<a href="../../doar.html" class="btn-primary" style="margin-top:1rem; display:inline-flex; align-items:center; gap:.5rem;">
 							<span>❤️</span> Apoie o projeto
 						</a>
 					</div>
 					<div class="footer-links">
 						<nav class="footer-col" aria-label="Plugins">
-							<p>Plugins</p>
+							<p>Aurora Shell</p>
 							<ul>
 								<li><a href="../contact-sounds/index.html">Contact Notification Sounds</a></li>
 								<li><a href="../inventory-manager/index.html">Inventory Manager</a></li>
@@ -411,30 +411,30 @@ up in the app name is covered only when no app allow-list is configured).</p>
 						<nav class="footer-col" aria-label="Projetos">
 							<p>Projetos</p>
 							<ul>
-								<li><a href="https://github.com/Nilsonlinux/noctalia-plugins" target="_blank" rel="noopener noreferrer">noctalia-plugins</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">aurora-shell-plugins</a></li>
 								<li><a href="https://github.com/Nilsonlinux?tab=repositories" target="_blank" rel="noopener noreferrer">Repositórios</a></li>
-								<li><a href="https://raw.githubusercontent.com/Nilsonlinux/noctalia-plugins/refs/heads/main/catalog.toml" target="_blank" rel="noopener noreferrer">catalog.toml</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">catalog.toml</a></li>
 							</ul>
 						</nav>
 						<nav class="footer-col" aria-label="Documentação">
 							<p>Docs</p>
 							<ul>
-								<li><a href="https://docs.noctalia.dev" target="_blank" rel="noopener noreferrer">Noctalia Docs</a></li>
-								<li><a href="https://docs.noctalia.dev/plugins" target="_blank" rel="noopener noreferrer">Plugins API</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">Aurora Shell Docs</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">Plugins API</a></li>
 							</ul>
 						</nav>
 						<nav class="footer-col" aria-label="Comunidade">
 							<p>Redes</p>
 							<ul>
 								<li><a href="https://github.com/Nilsonlinux" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-								<li><a href="https://discord.noctalia.dev" target="_blank" rel="noopener noreferrer">Discord Noctalia</a></li>
+								<li><a href="https://t.me/NLinuxCommunity" target="_blank" rel="noopener noreferrer">Discord Aurora Shell</a></li>
 							</ul>
 						</nav>
 					</div>
 				</div>
 				<div class="footer-bottom">
 					<p>© <span id="year"></span> Nilsonlinux · feito com código, Linux e curiosidade.</p>
-					<p>Contact Notification Sounds · plugin para Noctalia</p>
+					<p>Contact Notification Sounds · plugin para Aurora Shell</p>
 				</div>
 			</div>
 		</footer>

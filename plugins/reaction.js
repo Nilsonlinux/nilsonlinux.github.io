@@ -11,7 +11,7 @@
 (() => {
 	const $ = (s, el = document) => el.querySelector(s);
 	const username = 'Nilsonlinux';
-	const repo = 'noctalia-plugins';
+	const repo = 'aurora-shell-plugins';
 	const seg = location.pathname.split('/').filter(Boolean);
 	if (seg[seg.length - 1] === 'index.html') seg.pop();
 	const isPluginPage = seg[0] === 'plugins';

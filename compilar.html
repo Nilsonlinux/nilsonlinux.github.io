@@ -564,7 +564,7 @@
 					<a href="docs.html"><i class="ti ti-book-2"></i>&nbsp;Docs</a>
 					<a href="changelog.html"><i class="ti ti-history"></i>&nbsp;Changelog</a>
 					<a href="compilar.html" class="active" aria-current="page"><i class="ti ti-hammer"></i>&nbsp;Compilar</a>
-					<a href="plugins.html"><i class="ti ti-plug"></i>&nbsp;Plugins</a>
+					<a href="plugins.html"><i class="ti ti-plug"></i>&nbsp;Aurora Shell</a>
 				</nav>
 				<div class="header-actions">
 					<a class="icon-btn icon-btn-telegram" href="https://t.me/NLinuxCommunity" target="_blank" rel="noopener noreferrer" aria-label="Canal do Telegram NLinux" title="Telegram NLinux"><i class="ti ti-brand-telegram"></i></a>
@@ -583,7 +583,7 @@
 				<a href="docs.html"><i class="ti ti-book-2"></i>&nbsp;Docs</a>
 				<a href="changelog.html"><i class="ti ti-history"></i>&nbsp;Changelog</a>
 				<a href="compilar.html" class="active"><i class="ti ti-hammer"></i>&nbsp;Compilar</a>
-				<a href="plugins.html"><i class="ti ti-plug"></i>&nbsp;Plugins</a>
+				<a href="plugins.html"><i class="ti ti-plug"></i>&nbsp;Aurora Shell</a>
 			</nav>
 		</header>
 
@@ -666,7 +666,7 @@ cd nlinux-iso-build
 								<li class="doc-li">Instala o <code>archiso</code> se faltar e <strong>regenera</strong> <code>iso/profile/</code> a partir do perfil releng instalado (compatível com a versão do <code>mkarchiso</code>).</li>
 								<li class="doc-li">Aplica os metadados de <code>iso/profiledef.sh</code> (nome/label/versão = <code>nlinux</code>, publisher <code>NLinux &lt;https://nlinux.dev&gt;</code>).</li>
 								<li class="doc-li">Anexa <code>iso/packages.live</code> à lista de pacotes do live e copia a camada <code>iso/airootfs/</code> (autologin, auto-run, branding, serviços do live).</li>
-								<li class="doc-li">Embute o projeto em <code>/opt/noctalia-installer</code> no live (<code>install.sh</code>, <code>install/</code>, <code>config/</code>, <code>packages/</code>, <code>web/</code>) e a <strong>Loja NLinux Software</strong> em <code>/opt/nlinux-software</code>, a partir da cópia publicada em <code>nlinux-software/</code>.</li>
+								<li class="doc-li">Embute o projeto em <code>/opt/aurora-shell-installer</code> no live (<code>install.sh</code>, <code>install/</code>, <code>config/</code>, <code>packages/</code>, <code>web/</code>) e a <strong>Loja NLinux Software</strong> em <code>/opt/nlinux-software</code>, a partir da cópia publicada em <code>nlinux-software/</code>.</li>
 								<li class="doc-li">Transforma o boot: <strong>systemd-boot</strong> (UEFI), <strong>GRUB</strong> (UEFI) e <strong>syslinux</strong> (BIOS), com títulos, itens e a splash do NLinux.</li>
 								<li class="doc-li">Roda <code>mkarchiso -v</code> — que executa a camada <code>iso/airootfs/root/customize_airootfs.sh</code> no chroot do build (AUR, greetd, usuário do live, autologin) — e gera a ISO (~3,0 GB).</li>
 							</ol>
@@ -708,7 +708,7 @@ gpg --verify nlinux-software/nlinux-software-v&lt;N&gt;.tar.gz.asc nlinux-softwa
 							</div>
 							<div class="callout warn">
 								<i class="ti ti-alert-triangle"></i>
-								<p>Não rode dois builds ao mesmo tempo: o script roda em um namespace de mounts privado e desmonta mounts deixados por builds interrompidos antes de começar. A camada do live compila os pacotes AUR via <code>yay</code> em duas etapas (<code>noctalia-greeter</code>, <code>xdg-desktop-portal-umbriel-git</code> e <code>xwayland-satellite-git</code> primeiro; depois <code>umbriel-git</code> e <code>whatsapp-linux-desktop-bin</code>, que dependem do portal) — por isso o build é <strong>lento</strong> (Rust/cargo) e precisa de internet.</p>
+								<p>Não rode dois builds ao mesmo tempo: o script roda em um namespace de mounts privado e desmonta mounts deixados por builds interrompidos antes de começar. A camada do live compila os pacotes AUR via <code>yay</code> em duas etapas (<code>aurora-greeter</code>, <code>xdg-desktop-portal-umbriel-git</code> e <code>xwayland-satellite-git</code> primeiro; depois <code>umbriel-git</code> e <code>whatsapp-linux-desktop-bin</code>, que dependem do portal) — por isso o build é <strong>lento</strong> (Rust/cargo) e precisa de internet.</p>
 							</div>
 							<p class="doc-p">Depois de gerar, grave a ISO com <code>dd</code> ou balenaEtcher e valide na máquina de destino. Detalhes da release na <a class="link-accent" href="baixar.html">página do NLinux</a>.</p>
 						</section>
@@ -745,7 +745,7 @@ NLinux.jpg / splash.png   arte do menu de boot</code></pre>
 									<tbody>
 										<tr><td>1</td><td class="mono">10-system.sh</td><td>Fuso, locale, keymap, hostname/hosts, branding do <code>os-release</code>, <code>pacman</code>, <code>pacman-key</code>, initramfs (com <code>sd-encrypt</code> quando há LUKS), <strong>zram</strong>, usuários e senhas (shell <strong>fish</strong>), sudoers e <strong>systemd-boot</strong> com a entrada NLinux</td></tr>
 										<tr><td>2</td><td class="mono">20-aur.sh</td><td>Usuário de sistema <code>greeter</code>; usuário temporário <code>builder</code> (sudo sem senha) para instalar o <code>yay-bin</code> e rodar <code>yay -S</code> dos pacotes AUR; remove o <code>builder</code> no final</td></tr>
-										<tr><td>3</td><td class="mono">30-greetd.sh</td><td><code>/etc/greetd/config.toml</code> com o <strong>noctalia-greeter</strong> (sessão padrão <code>umbriel</code>)</td></tr>
+										<tr><td>3</td><td class="mono">30-greetd.sh</td><td><code>/etc/greetd/config.toml</code> com o <strong>aurora-greeter</strong> (sessão padrão <code>umbriel</code>)</td></tr>
 										<tr><td>4</td><td class="mono">40-user-config.sh</td><td>Copia <code>config/.config</code> → <code>~/.config</code> e <code>config/.local</code> → <code>~/.local</code> (ícones/cursor Bibata, logo do fastfetch), resolvendo templates <code>.tpl</code> com o layout do teclado</td></tr>
 										<tr><td>5</td><td class="mono">41-welcome.sh</td><td>Marca <code>/etc/nlinux-installed</code> e instala o <code>nlinux-welcome</code> (janela única no 1º login)</td></tr>
 										<tr><td>6</td><td class="mono">50-services.sh</td><td>Habilita NetworkManager, bluetooth, greetd, accounts-daemon e <strong>packagekit</strong>; adiciona o <strong>Flathub</strong> como remoto Flatpak do usuário; roda <strong><code>appstreamcli refresh --force</code></strong> (metadados AppStream para a loja e o App Center); escreve <code>/etc/environment</code> (Wayland + cursor <code>Bibata-Modern-Ice</code>) e liga o NTP com <code>systemd-timesyncd</code></td></tr>
@@ -762,8 +762,8 @@ NLinux.jpg / splash.png   arte do menu de boot</code></pre>
 									<thead><tr><th>Lista</th><th>Conteúdo</th></tr></thead>
 									<tbody>
 										<tr><td class="mono">packages/base.packages</td><td>Kernel e firmware, rede (NetworkManager, bluez), áudio (PipeWire + WirePlumber), <code>cryptsetup</code>/<code>lvm2</code>, fontes, ferramentas de terminal (fzf, ripgrep, fd, eza, bat, starship, fastfetch, btop, htop) e <code>pacman-contrib</code></td></tr>
-										<tr><td class="mono">packages/desktop.packages</td><td>Stack Noctalia (<code>noctalia</code>, <code>greetd</code>), <code>kitty</code>, fish, starship, fastfetch, apps (firefox, nautilus, discord, telegram, spotify-launcher, gnome-text-editor), swaylock/idle, wl-clipboard, grim/slurp, <code>zram-generator</code>, mpv/ffmpeg/imagemagick, <code>jq</code>/<code>yq</code> e as dependências da loja (python, python-gobject, webkit2gtk-4.1)</td></tr>
-										<tr><td class="mono">packages/aur.packages</td><td><code>xdg-desktop-portal-umbriel-git</code>, <code>umbriel-git</code>, <code>noctalia-greeter</code>, <code>xwayland-satellite-git</code> (X11 no Umbriel) e <code>whatsapp-linux-desktop-bin</code> — via <code>yay</code> no chroot</td></tr>
+										<tr><td class="mono">packages/desktop.packages</td><td>Stack Aurora Shell (<code>aurora-shell</code>, <code>greetd</code>), <code>kitty</code>, fish, starship, fastfetch, apps (firefox, nautilus, discord, telegram, spotify-launcher, gnome-text-editor), swaylock/idle, wl-clipboard, grim/slurp, <code>zram-generator</code>, mpv/ffmpeg/imagemagick, <code>jq</code>/<code>yq</code> e as dependências da loja (python, python-gobject, webkit2gtk-4.1)</td></tr>
+										<tr><td class="mono">packages/aur.packages</td><td><code>xdg-desktop-portal-umbriel-git</code>, <code>umbriel-git</code>, <code>aurora-greeter</code>, <code>xwayland-satellite-git</code> (X11 no Umbriel) e <code>whatsapp-linux-desktop-bin</code> — via <code>yay</code> no chroot</td></tr>
 										<tr><td class="mono">iso/packages.live</td><td>Ferramentas do instalador (cryptsetup, gdisk, btrfs-progs, parted, python, webkit2gtk-4.1, efibootmgr, polkit), rede, bluetooth, áudio e os mesmos apps do desktop, para o live ser uma cópia fiel do sistema instalado</td></tr>
 									</tbody>
 								</table>
@@ -869,7 +869,7 @@ NLinux.jpg / splash.png   arte do menu de boot</code></pre>
 								<p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--faint)">documentação</p>
 							</div>
 						</div>
-						<p class="footer-blurb">Documentação da distribuição Arch Linux do Nilsonlinux: compositor Umbriel, login greetd, shell Noctalia V5, loja nativa e instalador web — tudo open source.</p>
+						<p class="footer-blurb">Documentação da distribuição Arch Linux do Nilsonlinux: compositor Umbriel, login greetd, shell Aurora Shell, loja nativa e instalador web — tudo open source.</p>
 						<a href="doar.html" class="btn-primary" style="margin-top:1rem; display:inline-flex; align-items:center; gap:.5rem;">
 							<span>❤️</span> Apoie o projeto
 						</a>
@@ -900,7 +900,7 @@ NLinux.jpg / splash.png   arte do menu de boot</code></pre>
 								<li><a href="https://github.com/Nilsonlinux" target="_blank" rel="noopener noreferrer">GitHub</a></li>
 								<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build" target="_blank" rel="noopener noreferrer">nlinux-iso-build</a></li>
 								<li><a href="https://github.com/Nilsonlinux/nlinux-software" target="_blank" rel="noopener noreferrer">nlinux-software</a></li>
-								<li><a href="plugins.html">Plugins</a></li>
+								<li><a href="plugins.html">Aurora Shell</a></li>
 								<li><a href="sobre.html">Sobre</a></li>
 								<li><a href="feed.xml">Feed RSS</a></li>
 							</ul>
@@ -909,16 +909,16 @@ NLinux.jpg / splash.png   arte do menu de boot</code></pre>
 							<p>Redes</p>
 							<ul>
 								<li><a href="https://github.com/Nilsonlinux?tab=repositories" target="_blank" rel="noopener noreferrer">Repositórios</a></li>
-								<li><a href="https://discord.noctalia.dev" target="_blank" rel="noopener noreferrer">Discord Noctalia</a></li>
-								<li><a href="https://docs.noctalia.dev" target="_blank" rel="noopener noreferrer">Noctalia Docs</a></li>
+								<li><a href="https://t.me/NLinuxCommunity" target="_blank" rel="noopener noreferrer">Discord Aurora Shell</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-aurora-shell" target="_blank" rel="noopener noreferrer">Aurora Shell Docs</a></li>
 								<li><a href="https://archlinux.org" target="_blank" rel="noopener noreferrer">Arch Linux</a></li>
 							</ul>
 						</nav>
 					</div>
 				</div>
 				<div class="footer-bottom">
-					<p>© <span id="year"></span> Nilsonlinux · NLinux — Arch, Umbriel e Noctalia V5.</p>
-					<p>base archlinux · compositor greetd/umbriel · shell noctalia v5</p>
+					<p>© <span id="year"></span> Nilsonlinux · NLinux — Arch, Umbriel e Aurora Shell.</p>
+					<p>base archlinux · compositor greetd/umbriel · shell Aurora Shell</p>
 				</div>
 			</div>
 		</footer>
