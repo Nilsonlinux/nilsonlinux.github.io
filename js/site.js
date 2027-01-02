@@ -20,7 +20,7 @@
    O conteúdo no HTML é só a reserva para quando o JS não carrega:
    nunca aponta para um arquivo ou uma data desatualizada.
    ============================================================ */
-const NLINUX_ISO_URL = 'https://drive.google.com/file/d/1XBB8sFhZFXLc6pGqsJN1N_mw_SGuEUiz/view?usp=sharing';
+const NLINUX_ISO_URL = 'https://drive.google.com/file/d/1GEHmOU17raZZKMdYFHvJAIagCWnu2yGc/view?usp=sharing';
 const NLINUX_ISO_DATE = '2026-11-11';
 const NLINUX_ISO_SHA256 = '69c4595c4be8352dcad61572860407f69d79e35a6b8a3accc129cd767ea53762';
 

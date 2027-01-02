@@ -18,7 +18,7 @@ ao vivo que boota direto no desktop e instala por uma interface web no navegador
 | Tamanho | 3 287 056 384 bytes (~3,06 GiB) |
 | Arquitetura | `x86_64` |
 | Data | 11 de novembro de 2026 |
-| Download | [Google Drive](https://drive.google.com/file/d/1XBB8sFhZFXLc6pGqsJN1N_mw_SGuEUiz/view?usp=sharing) |
+| Download | [Google Drive](https://drive.google.com/file/d/1GEHmOU17raZZKMdYFHvJAIagCWnu2yGc/view?usp=sharing) |
 | sha256 | `69c4595c4be8352dcad61572860407f69d79e35a6b8a3accc129cd767ea53762` |
 
 ### O que a ISO contém
