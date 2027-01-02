@@ -708,7 +708,7 @@ gpg --verify nlinux-software/nlinux-software-v&lt;N&gt;.tar.gz.asc nlinux-softwa
 							</div>
 							<div class="callout warn">
 								<i class="ti ti-alert-triangle"></i>
-								<p>Não rode dois builds ao mesmo tempo: o script roda em um namespace de mounts privado e desmonta mounts deixados por builds interrompidos antes de começar. A camada do live compila os pacotes AUR via <code>yay</code> em duas etapas (<code>aurora-greeter</code>, <code>xdg-desktop-portal-umbriel-git</code> e <code>xwayland-satellite-git</code> primeiro; depois <code>umbriel-git</code> e <code>whatsapp-linux-desktop-bin</code>, que dependem do portal) — por isso o build é <strong>lento</strong> (Rust/cargo) e precisa de internet.</p>
+								<p>Não rode dois builds ao mesmo tempo: o script roda em um namespace de mounts privado e desmonta mounts deixados por builds interrompidos antes de começar. Pacotes como <code>umbriel</code>, <code>xdg-desktop-portal-umbriel</code>, <code>noctalia-greeter</code> e <code>xwayland-satellite</code> vêm do repositório <strong>Extra</strong>. A compilação ainda usa a AUR para aplicativos como <code>whatsapp-linux-desktop-bin</code> e <code>zapfast-bin</code>, por isso pode ser lenta e precisa de internet.</p>
 							</div>
 							<p class="doc-p">Depois de gerar, grave a ISO com <code>dd</code> ou balenaEtcher e valide na máquina de destino. Detalhes da release na <a class="link-accent" href="baixar.html">página do NLinux</a>.</p>
 						</section>
@@ -762,8 +762,8 @@ NLinux.jpg / splash.png   arte do menu de boot</code></pre>
 									<thead><tr><th>Lista</th><th>Conteúdo</th></tr></thead>
 									<tbody>
 										<tr><td class="mono">packages/base.packages</td><td>Kernel e firmware, rede (NetworkManager, bluez), áudio (PipeWire + WirePlumber), <code>cryptsetup</code>/<code>lvm2</code>, fontes, ferramentas de terminal (fzf, ripgrep, fd, eza, bat, starship, fastfetch, btop, htop) e <code>pacman-contrib</code></td></tr>
-										<tr><td class="mono">packages/desktop.packages</td><td>Stack Aurora Shell (<code>aurora-shell</code>, <code>greetd</code>), <code>kitty</code>, fish, starship, fastfetch, apps (firefox, nautilus, discord, telegram, spotify-launcher, gnome-text-editor), swaylock/idle, wl-clipboard, grim/slurp, <code>zram-generator</code>, mpv/ffmpeg/imagemagick, <code>jq</code>/<code>yq</code> e as dependências da loja (python, python-gobject, webkit2gtk-4.1)</td></tr>
-										<tr><td class="mono">packages/aur.packages</td><td><code>xdg-desktop-portal-umbriel-git</code>, <code>umbriel-git</code>, <code>aurora-greeter</code>, <code>xwayland-satellite-git</code> (X11 no Umbriel) e <code>whatsapp-linux-desktop-bin</code> — via <code>yay</code> no chroot</td></tr>
+										<tr><td class="mono">packages/desktop.packages</td><td>Stack Aurora Shell (<code>aurora-shell</code>, <code>greetd</code>), <code>kitty</code>, fish, starship, fastfetch, apps (firefox, nautilus, discord, telegram, spotify-launcher, gnome-text-editor), swaylock/idle, wl-clipboard, grim/slurp e dependências da loja. Inclui do repositório Extra: <code>umbriel</code>, <code>xdg-desktop-portal-umbriel</code>, <code>noctalia-greeter</code> e <code>xwayland-satellite</code>.</td></tr>
+										<tr><td class="mono">packages/aur.packages</td><td><code>whatsapp-linux-desktop-bin</code> e <code>zapfast-bin</code> — instalados via <code>yay</code> no chroot</td></tr>
 										<tr><td class="mono">iso/packages.live</td><td>Ferramentas do instalador (cryptsetup, gdisk, btrfs-progs, parted, python, webkit2gtk-4.1, efibootmgr, polkit), rede, bluetooth, áudio e os mesmos apps do desktop, para o live ser uma cópia fiel do sistema instalado</td></tr>
 									</tbody>
 								</table>
