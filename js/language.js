@@ -172,6 +172,8 @@
 		'Papel de parede animado, temas, fontes, brilho e aparência personalizável.': 'Animated wallpaper, themes, fonts, brightness, and customizable appearance.',
 		'Sessão e segurança': 'Session and security',
 		'Bloqueio da tela, alternância de usuário, suspensão e autenticação Polkit.': 'Screen lock, user switching, suspend, and Polkit authentication.',
+		'A Aurora Shell é open source. Consulte o código, os arquivos QML, a configuração e as instruções de execução no repositório oficial.': 'Aurora Shell is open source. Explore the source code, QML files, configuration, and run instructions in the official repository.',
+		'Abrir repositório': 'Open repository',
 		'Desenvolvedor focado em Linux, Aurora Shell e automação. Plugins, ferramentas e dados atualizados diretamente do catalog.toml e das APIs do GitHub.': 'Developer focused on Linux, Aurora Shell, and automation. Plugins, tools, and data updated directly from catalog.toml and the GitHub APIs.',
 		'Voltar aos plugins': 'Back to plugins',
 		'Versões': 'Versions',
