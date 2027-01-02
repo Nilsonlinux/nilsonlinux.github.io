@@ -25,8 +25,8 @@ from xml.sax.saxutils import escape
 SITE = "https://nilsonlinux.github.io"
 FEED_URL = f"{SITE}/feed.xml"
 CHANGELOG_URL = f"{SITE}/changelog.html"
-SOURCE_URL = "https://github.com/Nilsonlinux/nlinux-iso-build/releases.atom"
-API_URL = "https://api.github.com/repos/Nilsonlinux/nlinux-iso-build/releases?per_page=100"
+SOURCE_URL = "https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases.atom"
+API_URL = "https://api.github.com/repos/Nilsonlinux/nlinux-iso-build-aurora/releases?per_page=100"
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 ROOT = Path(__file__).resolve().parent.parent

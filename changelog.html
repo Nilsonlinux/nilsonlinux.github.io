@@ -711,7 +711,7 @@
 								<i class="ti ti-info-circle"></i>
 								<p><strong>NLinux é rolling.</strong> Uma ISO é uma fotografia: os repositórios do Arch continuam andando depois dela. Por isso duas pessoas que instalaram a mesma ISO em dias diferentes podem ter pacotes diferentes. Para o dia a dia, atualize com <code>sudo pacman -Syu</code> em vez de reinstalar.</p>
 							</div>
-							<p class="doc-p">As versões são carregadas das <a class="link-accent" href="https://github.com/Nilsonlinux/nlinux-iso-build/releases" target="_blank" rel="noopener noreferrer">GitHub Releases do nlinux-iso-build</a>.</p>
+							<p class="doc-p">As versões são carregadas das <a class="link-accent" href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases" target="_blank" rel="noopener noreferrer">GitHub Releases do nlinux-iso-build-aurora</a>.</p>
 							<p class="doc-p"><i class="ti ti-rss"></i> Prefere acompanhar pelo leitor de feeds? <a class="link-accent" href="feed.xml">Assine o RSS das releases</a> e receba as versões novas sem abrir o site.</p>
 						</section>
 
@@ -773,7 +773,7 @@
 							<p>Projeto</p>
 							<ul>
 								<li><a href="https://github.com/Nilsonlinux" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-								<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build" target="_blank" rel="noopener noreferrer">nlinux-iso-build</a></li>
+								<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora" target="_blank" rel="noopener noreferrer">nlinux-iso-build-aurora</a></li>
 								<li><a href="https://github.com/Nilsonlinux/nlinux-software" target="_blank" rel="noopener noreferrer">nlinux-software</a></li>
 								<li><a href="plugins.html">Aurora Shell</a></li>
 							</ul>
@@ -960,7 +960,7 @@
 	const releaseStatus = $('#githubReleaseStatus');
 	const releaseList = $('#githubReleaseList');
 	const latestReleaseBadge = $('#latestReleaseBadge');
-	const releasesPage = 'https://github.com/Nilsonlinux/nlinux-iso-build/releases';
+	const releasesPage = 'https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases';
 	const releaseCacheKey = 'nlinux.github-releases.v1';
 	const releaseCacheTtl = 24 * 60 * 60 * 1000;
 	const readDailyCache = key => {
@@ -996,7 +996,7 @@
 		const cached = readDailyCache(cacheKey);
 		if (cached) return { signed: cached.signed === true, verified: cached.verified === true };
 		if (!allowRequest) return { signed: false, verified: false };
-		const api = 'https://api.github.com/repos/Nilsonlinux/nlinux-iso-build';
+		const api = 'https://api.github.com/repos/Nilsonlinux/nlinux-iso-build-aurora';
 		try {
 			const refResponse = await fetch(`${api}/git/ref/tags/${encodeURIComponent(tag)}`, {
 				headers: { Accept: 'application/vnd.github+json' },
@@ -1477,7 +1477,7 @@
 
 		try {
 			const response = await fetch(
-				'https://api.github.com/repos/Nilsonlinux/nlinux-iso-build/releases?per_page=100',
+				'https://api.github.com/repos/Nilsonlinux/nlinux-iso-build-aurora/releases?per_page=100',
 				{ headers: { Accept: 'application/vnd.github+json' }, cache: 'no-store' }
 			);
 			if (!response.ok) throw new Error(`GitHub API respondeu HTTP ${response.status}`);

@@ -18,8 +18,8 @@
     </image>
     <item>
       <title>NLinux 2026.11.11</title>
-      <link>https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.11.11</link>
-      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.11.11</guid>
+      <link>https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.11.11</link>
+      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.11.11</guid>
       <pubDate>Wed, 11 Nov 2026 13:02:24 +0000</pubDate>
       <description><![CDATA[<h2>Novidades</h2>
 <ul>
@@ -49,11 +49,11 @@
 <li><a href="https://nilsonlinux.github.io/changelog.html" rel="nofollow">Changelog</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">Loja NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>
 <h2>Versões anteriores</h2>
 <ul>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.11.05">NLinux 2026.11.05</a> — identidade consolidada, instalação rápida offline e assinatura GPG configurada.</li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.11.05">NLinux 2026.11.05</a> — identidade consolidada, instalação rápida offline e assinatura GPG configurada.</li>
 </ul>]]></description>
       <content:encoded><![CDATA[<h2>Novidades</h2>
 <ul>
@@ -83,17 +83,17 @@
 <li><a href="https://nilsonlinux.github.io/changelog.html" rel="nofollow">Changelog</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">Loja NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>
 <h2>Versões anteriores</h2>
 <ul>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.11.05">NLinux 2026.11.05</a> — identidade consolidada, instalação rápida offline e assinatura GPG configurada.</li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.11.05">NLinux 2026.11.05</a> — identidade consolidada, instalação rápida offline e assinatura GPG configurada.</li>
 </ul>]]></content:encoded>
     </item>
     <item>
       <title>NLinux 2026.11.05</title>
-      <link>https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.11.05</link>
-      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.11.05</guid>
+      <link>https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.11.05</link>
+      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.11.05</guid>
       <pubDate>Thu, 05 Nov 2026 12:36:21 +0000</pubDate>
       <description><![CDATA[<h1>NLinux — release 2026.11.05</h1>
 <h2>Novidades</h2>
@@ -119,12 +119,12 @@
 <li><a href="https://nilsonlinux.github.io/changelog.html" rel="nofollow">Changelog</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">Loja NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>
 <h2>Versões anteriores</h2>
 <ul>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.15">NLinux 2026.10.15</a> — opencode incluído, GPL-3.0 explícito e atualização sem interrupções.</li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.09">NLinux 2026.10.09</a> — primeira release pública.</li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.15">NLinux 2026.10.15</a> — opencode incluído, GPL-3.0 explícito e atualização sem interrupções.</li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.09">NLinux 2026.10.09</a> — primeira release pública.</li>
 </ul>]]></description>
       <content:encoded><![CDATA[<h1>NLinux — release 2026.11.05</h1>
 <h2>Novidades</h2>
@@ -150,18 +150,18 @@
 <li><a href="https://nilsonlinux.github.io/changelog.html" rel="nofollow">Changelog</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">Loja NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>
 <h2>Versões anteriores</h2>
 <ul>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.15">NLinux 2026.10.15</a> — opencode incluído, GPL-3.0 explícito e atualização sem interrupções.</li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.09">NLinux 2026.10.09</a> — primeira release pública.</li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.15">NLinux 2026.10.15</a> — opencode incluído, GPL-3.0 explícito e atualização sem interrupções.</li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.09">NLinux 2026.10.09</a> — primeira release pública.</li>
 </ul>]]></content:encoded>
     </item>
     <item>
       <title>NLinux 2026.10.15</title>
-      <link>https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.15</link>
-      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.15</guid>
+      <link>https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.15</link>
+      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.15</guid>
       <pubDate>Fri, 16 Oct 2026 01:08:55 +0000</pubDate>
       <description><![CDATA[<h1>NLinux — release 2026.10.15</h1>
 <p>Segunda release pública do NLinux, baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual em 10 etapas e NLinux Software.</p>
@@ -191,7 +191,7 @@
 <li><a href="https://nilsonlinux.github.io/changelog.html" rel="nofollow">Changelog</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>]]></description>
       <content:encoded><![CDATA[<h1>NLinux — release 2026.10.15</h1>
 <p>Segunda release pública do NLinux, baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual em 10 etapas e NLinux Software.</p>
@@ -221,13 +221,13 @@
 <li><a href="https://nilsonlinux.github.io/changelog.html" rel="nofollow">Changelog</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>]]></content:encoded>
     </item>
     <item>
       <title>NLinux 2026.10.09</title>
-      <link>https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.09</link>
-      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build/releases/tag/2026.10.09</guid>
+      <link>https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.09</link>
+      <guid isPermaLink="true">https://github.com/Nilsonlinux/nlinux-iso-build-aurora/releases/tag/2026.10.09</guid>
       <pubDate>Sat, 03 Oct 2026 21:11:32 +0000</pubDate>
       <description><![CDATA[<h1>NLinux — primeira release pública</h1>
 <p>A primeira release pública do NLinux: distribuição baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual e NLinux Software.</p>
@@ -261,7 +261,7 @@
 <li><a href="https://nilsonlinux.github.io/docs.html" rel="nofollow">Documentação do NLinux</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>]]></description>
       <content:encoded><![CDATA[<h1>NLinux — primeira release pública</h1>
 <p>A primeira release pública do NLinux: distribuição baseada em Arch Linux, com desktop Wayland Umbriel, shell Aurora Shell, instalador visual e NLinux Software.</p>
@@ -295,7 +295,7 @@
 <li><a href="https://nilsonlinux.github.io/docs.html" rel="nofollow">Documentação do NLinux</a></li>
 <li><a href="https://nilsonlinux.github.io/recursos.html" rel="nofollow">Recursos</a></li>
 <li><a href="https://nilsonlinux.github.io/loja.html" rel="nofollow">NLinux Software</a></li>
-<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build">Código e instruções para compilar a ISO</a></li>
+<li><a href="https://github.com/Nilsonlinux/nlinux-iso-build-aurora">Código e instruções para compilar a ISO</a></li>
 </ul>]]></content:encoded>
     </item>
   </channel>

@@ -124,7 +124,7 @@ python3 -m http.server 8000
 ## Links
 
 - Site: <https://nilsonlinux.github.io/>
-- Build da ISO / instalador: <https://github.com/Nilsonlinux/nlinux-iso-build>
+- Build da ISO / instalador: <https://github.com/Nilsonlinux/nlinux-iso-build-aurora>
 - Loja NLinux Software: <https://github.com/Nilsonlinux/nlinux-software>
 
 ## Licença
